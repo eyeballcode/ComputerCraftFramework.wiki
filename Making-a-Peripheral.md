@@ -16,7 +16,9 @@ Next you will also want a `TileEntity` class. Do not implement `IPeripheral` her
 
 You also want a PeripheralProvider class. Remember to add the `@PeripheralTarget` annotation.
 
-Example: `@PeripheralTarget(name = "myMod_DEMO_Peripheral", targetClass = TileEntityDemoPeripheral.class)`
+Example: `@PeripheralTarget(getPeripheralName = "myMod_DEMO_Peripheral", targetClass = TileEntityDemoPeripheral.class)`
+
+targetClass must be a TileEntity!
 
 In your `init` method, You want to add
 `boolean success = FMLInterModComms.sendMessage("ComputerCraftFramework", "addPeripheralTarget", "fully.Qualified.Path.To.Class");`. Replace "fully.Qualified.Path.To.Class" with the full path to `PeripheralProvider`.
