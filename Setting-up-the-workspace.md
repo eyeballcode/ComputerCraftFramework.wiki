@@ -16,3 +16,5 @@ How to setup your forge environment
 7.Copy the contents of `com.eyeball.ccframework.api` to the new `api` folder
 
 8. Follow the other tutorials!
+
+__NOTE: The computercraft website is `http://goo.gl/yiT0uE` because `computercraft.info` is not a URL to markdown. :(__
