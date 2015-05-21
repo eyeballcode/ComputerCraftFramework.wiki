@@ -14,10 +14,14 @@ First, you want a PeripheralProvider class. Put the `@PeripheralTarget` annotati
 
 Example: `@PeripheralTarget(name = "IC2_energystorage", targetClass = ic2.api.energy.tile.IEnergyStorage.class)`
 
+
 Add whatever methods you want.
 
 Example:
 `@LuaMethod(name = "getEnergyStored")`
+
 `public double getEnergyStored(TileEntity tile) {`
+
 `  return (double((IEnergyStroage) tile).getStored())`
+
 `}`
